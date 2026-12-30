@@ -78,8 +78,11 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-smartnetpilot luci-i18n-smartnetpilot
 # Substore 订阅管理 (substore)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
 
-# Wireguard VPN控制面板 (wireguard)
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard qrencode"
-
 # tasks任务管理 (tasks)
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-tasks luci-i18n-tasks-zh-cn"
+
+# wifimgr WiFi管家 (wifimgr)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-wifimgr luci-i18n-wifimgr-zh-cn"
+
+# Wireguard VPN控制面板 (wireguard)
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard qrencode"
